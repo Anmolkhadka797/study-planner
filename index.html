@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Study Planner</h1>
+    <p class="sub">Track assignments by course, see what is due, and log focus time. Everything is saved in your browser.</p>
+  </header>
+
+  <main>
+    <section id="summary" class="summary" aria-live="polite"></section>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Add a task</h2>
+        <form id="task-form">
+          <label>Task <input name="title" required maxlength="100"></label>
+          <label>Course <input name="course" required maxlength="60" placeholder="e.g. CS 4200"></label>
+          <label>Due date <input type="date" name="due"></label>
+          <label>Priority
+            <select name="priority">
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+              <option value="low">Low</option>
+            </select>
+          </label>
+          <button type="submit">Add task</button>
+          <p id="form-error" class="form-error" role="alert"></p>
+        </form>
+      </section>
+
+      <section class="card focus">
+        <h2>Focus timer</h2>
+        <p id="timer" class="timer" aria-live="off">25:00</p>
+        <div class="row">
+          <button id="timer-toggle" type="button">Start</button>
+          <button id="timer-reset" type="button" class="secondary">Reset</button>
+        </div>
+        <p id="focus-total" class="muted"></p>
+      </section>
+    </div>
+
+    <section class="card">
+      <h2>Course progress</h2>
+      <ul id="courses" class="courses"></ul>
+      <p id="courses-empty" class="muted">Add a task to see progress by course.</p>
+    </section>
+
+    <section class="card">
+      <h2>Tasks</h2>
+      <ul id="tasks" class="tasks"></ul>
+      <p id="tasks-empty" class="muted">No tasks yet.</p>
+    </section>
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

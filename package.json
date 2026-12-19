@@ -1,0 +1,11 @@
+{
+  "name": "study-planner",
+  "version": "1.0.0",
+  "description": "Course-based task planner with a focus timer, built with vanilla JavaScript",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 5500"
+  },
+  "license": "MIT"
+}

@@ -4,6 +4,8 @@
 
 A browser-based planner for students. Add assignments by course, see what is overdue or due this week, track progress per course, and log time with a 25-minute focus timer. Data is saved in `localStorage`, so there is no account or server to set up.
 
+[Open the live demo](https://anmolkhadka797.github.io/study-planner/)
+
 ## Features
 
 - Tasks with course, due date, and priority, sorted so the most urgent open work is first

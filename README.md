@@ -1,5 +1,7 @@
 # Study Planner
 
+[![CI](https://github.com/Anmolkhadka797/study-planner/actions/workflows/ci.yml/badge.svg)](https://github.com/Anmolkhadka797/study-planner/actions/workflows/ci.yml)
+
 A browser-based planner for students. Add assignments by course, see what is overdue or due this week, track progress per course, and log time with a 25-minute focus timer. Data is saved in `localStorage`, so there is no account or server to set up.
 
 ## Features
@@ -24,6 +26,14 @@ npm start
 ```
 
 Then open <http://localhost:5500>.
+
+## Try a sample workflow
+
+1. Add assignments from two courses with different deadlines.
+2. Mark one task complete and review the course progress and open-task totals.
+3. Start a focus session to track study time in the browser.
+
+This is a local-first application: records live in the current browser, are not synced to other devices, and may be lost if site storage is cleared. Use fictional entries when sharing a demonstration.
 
 ## Run the tests
 
